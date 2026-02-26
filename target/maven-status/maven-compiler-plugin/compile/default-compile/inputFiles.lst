@@ -1,0 +1,13 @@
+C:\Users\NERQI\0486_Accés de dades\VisitaMedica_JDBC\src\aplicacio\BorrarVisitaService.java
+C:\Users\NERQI\0486_Accés de dades\VisitaMedica_JDBC\src\aplicacio\BuscarPerIdVisitaService.java
+C:\Users\NERQI\0486_Accés de dades\VisitaMedica_JDBC\src\aplicacio\CrearVisitaService.java
+C:\Users\NERQI\0486_Accés de dades\VisitaMedica_JDBC\src\aplicacio\ListarVisitesService.java
+C:\Users\NERQI\0486_Accés de dades\VisitaMedica_JDBC\src\aplicacio\ModificarVisitaService.java
+C:\Users\NERQI\0486_Accés de dades\VisitaMedica_JDBC\src\aplicacio\ValidacionsVisita.java
+C:\Users\NERQI\0486_Accés de dades\VisitaMedica_JDBC\src\domini\IVisitaMedicaRepository.java
+C:\Users\NERQI\0486_Accés de dades\VisitaMedica_JDBC\src\domini\VisitaMedica.java
+C:\Users\NERQI\0486_Accés de dades\VisitaMedica_JDBC\src\infraestructura\db\DatabaseConnection.java
+C:\Users\NERQI\0486_Accés de dades\VisitaMedica_JDBC\src\infraestructura\db\VisitaMedicaSqlRepository.java
+C:\Users\NERQI\0486_Accés de dades\VisitaMedica_JDBC\src\inicio\Main.java
+C:\Users\NERQI\0486_Accés de dades\VisitaMedica_JDBC\src\interficie\consola\FormUtilsConsola.java
+C:\Users\NERQI\0486_Accés de dades\VisitaMedica_JDBC\src\interficie\consola\FormVisitaConsola.java
